@@ -29,7 +29,7 @@ public class DRMMetadata {
             @SerializedName("program_type") DRMProgramType programType) {
     }
 
-    public record DRMLanguage(@SerializedName("fac_id") int id, String naem) {
+    public record DRMLanguage(@SerializedName("fac_id") int id, String name) {
     }
 
     public record DRMProgramType(int id, String name) {
