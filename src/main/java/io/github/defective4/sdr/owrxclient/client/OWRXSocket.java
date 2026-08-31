@@ -213,7 +213,6 @@ public class OWRXSocket extends WebSocketClient {
         }
         try {
             JsonObject root = JsonParser.parseString(message).getAsJsonObject();
-            System.err.println(message);
             try {
                 ServerMessageType type = ServerMessageType.valueOf(root.get("type").getAsString().toUpperCase());
                 Object serverMessage = gson.fromJson(root.has("value") ? root.get("value") : root,
