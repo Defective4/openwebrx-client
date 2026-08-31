@@ -44,6 +44,7 @@ Currently, the project is in WIP state, there is no stable release.
   - [x] VDL-M2
   - [x] DAB
   - [x] RTTY
+  - [x] DRM
   - [ ] Possibly more
 
 ## How to use
