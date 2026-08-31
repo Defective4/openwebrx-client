@@ -15,6 +15,7 @@ import io.github.defective4.sdr.owrxclient.model.ServerChatMessage;
 import io.github.defective4.sdr.owrxclient.model.ServerConfig;
 import io.github.defective4.sdr.owrxclient.model.demod.DemodulatorResult;
 import io.github.defective4.sdr.owrxclient.model.metadata.DABMetadata;
+import io.github.defective4.sdr.owrxclient.model.metadata.DRMMetadata;
 import io.github.defective4.sdr.owrxclient.model.metadata.RDSMetadata;
 
 public interface OWRXListener {
@@ -36,6 +37,8 @@ public interface OWRXListener {
     void demodulatorResultReceived(DemodulatorResult result);
 
     void dialFrequenciesUpdated(DialFrequency[] frequencies);
+
+    void drmMetadataReceived(DRMMetadata metadata);
 
     void featuresUpdated(List<Feature> features);
 

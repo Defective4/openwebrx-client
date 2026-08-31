@@ -70,8 +70,8 @@ public class RDSMetadata extends Metadata {
     @Override
     public String toString() {
         return "RDSMetadata [pi=" + pi + ", tp=" + tp + ", programType=" + programType + ", ta=" + ta + ", music="
-                + music + ", ps=" + ps + ", altFrequencies=" + Arrays.toString(altFrequencies)
-                + ", radiotext=" + radiotext + "]";
+                + music + ", ps=" + ps + ", altFrequencies=" + Arrays.toString(altFrequencies) + ", radiotext="
+                + radiotext + "]";
     }
 
 }

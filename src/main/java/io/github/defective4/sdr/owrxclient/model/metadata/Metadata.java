@@ -2,7 +2,7 @@ package io.github.defective4.sdr.owrxclient.model.metadata;
 
 public class Metadata {
     public static enum Type {
-        DAB, WFM;
+        DAB, DRM, WFM;
     }
 
     private final Type type;

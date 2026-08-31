@@ -21,8 +21,8 @@ public class VDL2Message extends DemodulatorResult {
     private final long ttl;
     private final String type;
 
-    public VDL2Message(long timestamp, String icao, String country, String countryCode, String aircraft,
-            String type, String flight, int frequency, long ttl, String color, String destination, String message) {
+    public VDL2Message(long timestamp, String icao, String country, String countryCode, String aircraft, String type,
+            String flight, int frequency, long ttl, String color, String destination, String message) {
         super("VDL2");
         this.timestamp = timestamp;
         this.icao = icao;

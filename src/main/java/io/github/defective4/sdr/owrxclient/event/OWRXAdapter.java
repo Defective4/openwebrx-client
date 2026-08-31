@@ -15,6 +15,7 @@ import io.github.defective4.sdr.owrxclient.model.ServerChatMessage;
 import io.github.defective4.sdr.owrxclient.model.ServerConfig;
 import io.github.defective4.sdr.owrxclient.model.demod.DemodulatorResult;
 import io.github.defective4.sdr.owrxclient.model.metadata.DABMetadata;
+import io.github.defective4.sdr.owrxclient.model.metadata.DRMMetadata;
 import io.github.defective4.sdr.owrxclient.model.metadata.RDSMetadata;
 
 public abstract class OWRXAdapter implements OWRXListener {
@@ -45,6 +46,9 @@ public abstract class OWRXAdapter implements OWRXListener {
 
     @Override
     public void dialFrequenciesUpdated(DialFrequency[] frequencies) {}
+
+    @Override
+    public void drmMetadataReceived(DRMMetadata metadata) {}
 
     @Override
     public void featuresUpdated(List<Feature> features) {}
