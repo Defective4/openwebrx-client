@@ -11,7 +11,7 @@ public enum ServerMessageType {
     CLIENTS(Integer.class), CONFIG(ServerConfig.class), CPUUSAGE(Float.class), DIAL_FREQUENCIES(DialFrequency[].class),
     FEATURES(Map.class), METADATA(JsonObject.class), MODES(ReceiverMode[].class), PROFILES(ReceiverProfile[].class),
     RECEIVER_DETAILS(ReceiverDetails.class), SECONDARY_CONFIG(SecondaryConfig.class),
-    SECONDARY_DEMOD(JsonElement.class), SMETER(Float.class), TEMPERATURE(Integer.class);
+    SECONDARY_DEMOD(JsonElement.class), SMETER(Float.class), TEMPERATURE(Integer.class), SDR_ERROR(String.class);
 
     private final Class<?> modelClass;
 

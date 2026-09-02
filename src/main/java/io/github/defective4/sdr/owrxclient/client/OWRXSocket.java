@@ -218,6 +218,7 @@ public class OWRXSocket extends WebSocketClient {
                 Object serverMessage = gson.fromJson(root.has("value") ? root.get("value") : root,
                         type.getModelClass());
                 switch (type) {
+                    case SDR_ERROR -> listeners.forEach(ls -> ls.sdrError((String) serverMessage));
                     case CONFIG -> {
                         ServerConfig cfg = (ServerConfig) serverMessage;
                         if (cfg.audioCompression() != null && !audioCompressionForced) try {

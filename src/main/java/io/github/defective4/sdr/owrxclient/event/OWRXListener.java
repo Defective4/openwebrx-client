@@ -69,4 +69,6 @@ public interface OWRXListener {
     void signalMeterUpdated(float signalLevel);
 
     void temperatureUpdated(int temperatureC);
+
+    void sdrError(String message);
 }

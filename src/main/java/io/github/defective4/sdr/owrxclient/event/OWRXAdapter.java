@@ -95,4 +95,6 @@ public abstract class OWRXAdapter implements OWRXListener {
     @Override
     public void temperatureUpdated(int temperatureC) {}
 
+    @Override
+    public void sdrError(String message) {}
 }
