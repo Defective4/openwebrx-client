@@ -264,10 +264,10 @@ public class OWRXSocket extends WebSocketClient {
                         }
                     }
                     case FEATURES -> {
-                        Map<String, Boolean> featureMap = (Map<String, Boolean>) serverMessage;
+                        Map<String, String> featureMap = (Map<String, String>) serverMessage;
                         List<Feature> features = new ArrayList<>();
-                        for (Entry<String, Boolean> entry : featureMap.entrySet()) {
-                            if (!entry.getValue()) continue;
+                        for (Entry<String, String> entry : featureMap.entrySet()) {
+                            if (!"true".equals(entry.getValue())) continue;
                             try {
                                 features.add(Feature.valueOf(entry.getKey().toUpperCase().replace("-", "_")));
                             } catch (IllegalArgumentException e) {}
@@ -303,7 +303,7 @@ public class OWRXSocket extends WebSocketClient {
                             }
 
                             if (metaType != null) switch (metaType) {
-                                case WFM -> ls.rdsReceived(gson.fromJson(obj, RDSMetadata.class));
+                                case RDS -> ls.rdsReceived(gson.fromJson(obj, RDSMetadata.class));
                                 case DAB -> ls.dabMetadataReceived(gson.fromJson(obj, DABMetadata.class));
                                 case DRM -> ls.drmMetadataReceived(gson.fromJson(obj, DRMMetadata.class));
                                 default -> {}

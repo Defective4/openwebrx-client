@@ -24,7 +24,7 @@ public class RDSMetadata extends Metadata {
 
     public RDSMetadata(String pi, boolean tp, String programType, boolean ta, boolean music, String ps,
             int[] altFrequencies, String radiotext) {
-        super(Metadata.Type.WFM);
+        super(Metadata.Type.RDS);
         this.pi = pi;
         this.tp = tp;
         this.programType = programType;
