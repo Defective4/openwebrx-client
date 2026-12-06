@@ -1,3 +1,6 @@
+# This repo was moved
+You can now find it at [Codeberg](https://codeberg.org/Defective/openwebrx-client).  
+This repo will be removed from GitHub soon.  
 # OpenWebRX Client
 A standalone client library for OpenWebRX(+) receivers
 
